@@ -1,6 +1,6 @@
 {
-  "total_sites": 50,
-  "kept_sites": 29,
+  "total_sites": 49,
+  "kept_sites": 28,
   "removed_sites": [
     {
       "key": "MDrive",
@@ -21,6 +21,12 @@
       "reason": "explicit key"
     },
     {
+      "key": "AiDj",
+      "name": "❤️AI剧┃弹幕",
+      "api": "csp_AiDjGuard",
+      "reason": "explicit key"
+    },
+    {
       "key": "seed",
       "name": "💡聚剧┃四盘",
       "api": "csp_SeedhubGuard",
@@ -30,12 +36,6 @@
       "key": "剧迷",
       "name": "🍊橘猫┃多线",
       "api": "csp_JumiTvGuard",
-      "reason": "explicit key"
-    },
-    {
-      "key": "AiDj",
-      "name": "❤️AI剧┃弹幕",
-      "api": "csp_AiDjGuard",
       "reason": "explicit key"
     },
     {

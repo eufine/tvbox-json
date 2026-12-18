@@ -1,10 +1,10 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/fd42f17c8d38ac452e0ae01adf5ffaa6.jpg;md5;f9eec120d4f378ea98005b85d7fd9f9c",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <修复所有>",
+      "name": "片单┃ <Fix夸父 AI 瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -32,15 +32,6 @@
       "quickSearch": 1,
       "changeable": 0,
       "ext": "rfOIzPkSUkANv6AT2prC8en3+Trbx4jq3i8iepe3AAlFJlcJ8nEyo7U0Zv5Ly99uvDeRbsAQwngm4DhwCew4GZ2NpO2FWja5GbiLw/2+VyOxmwVkfRMWv4r7F0yFFcgHZdBu8XhZS17qCOz4hFXmThTNJJ6r6izqIDiy35MRVt1r5SFVFYMtnUTQrp+ZBiYW36CCI5fykR7RtA1QQQjazGJoVUFvZT57WbmPsbmEq4PL3sG/d+4AaXHujcfaLgOj2edXRYrRLyZgRDXu5rPlrch5yOPchlAyQA15/MbFhVwQeGBiKp/Ol0PSYQ0L1LYiplgqx0aqcFWB3SSrfadD1ta+PdJhQi6Ns55eNKyCrQIerEX3CWe/XK76nWvQ56ODrocvbicwZNeFBEManAuunz1sNQ2DrzHETbmz4uIhIKURTSi2DzPpheVx1xMUpM0KdwYvDStMdYpN338GiDAa0ljQjoKl4a1pZL7G+94WHpgTaMYHOYBZQWdjR4LFZ8IbYaWLmbViXGQ0Q1467upx9DPMuiXhyvxJcKCd25sXD7kQb7RxdFMuy0DUzXHYRuD9"
-    },
-    {
-      "key": "YGP",
-      "name": "🚀荐影┃预告片",
-      "type": 3,
-      "api": "csp_YGPGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
     },
     {
       "key": "alllive",
@@ -235,10 +226,10 @@
       "changeable": 1
     },
     {
-      "key": "看球",
-      "name": "⚽八八┃看球",
+      "key": "九五",
+      "name": "⚽九五┃看球",
       "type": 3,
-      "api": "csp_KanqiuGuard",
+      "api": "csp_K9580Guard",
       "timeout": 10,
       "searchable": 0,
       "changeable": 0,
@@ -348,10 +339,9 @@
   ],
   "lives": [
     {
-      "name": "综合",
+      "name": "Supprise0901",
       "type": 0,
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang)",
+      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "playerType": 2
     },
     {
