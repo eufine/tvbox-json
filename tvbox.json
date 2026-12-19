@@ -1,10 +1,10 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/fd42f17c8d38ac452e0ae01adf5ffaa6.jpg;md5;f9eec120d4f378ea98005b85d7fd9f9c",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/5312ec01c85c9bf9c6c4f39260520c5d.jpg;md5;59126ce800be5972d1d4864b024aaabb",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix夸父 AI 瓜子>",
+      "name": "片单┃ <Fix夸父AI瓜子看球>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -339,7 +339,7 @@
   ],
   "lives": [
     {
-      "name": "Supprise0901",
+      "name": "Supprise",
       "type": 0,
       "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "playerType": 2
